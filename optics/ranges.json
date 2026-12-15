@@ -1,0 +1,996 @@
+{
+  "02514236001_04201_00001": {
+    "name": "jw02514236001_04201_00001_nrcalong_uncal.fits",
+    "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw02514236001_04201_00001_nrcalong_uncal.fits",
+    "date": "2023-10-14T05:26:06.216",
+    "kind": "NRC_IMAGE",
+    "filter": "F277W",
+    "mode": "MEDIUM2",
+    "group_seconds": 107.368,
+    "groups_one_based": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "origin_xy": [
+      1648,
+      788
+    ],
+    "origin_is_zero_based": true,
+    "header_bytes": 25920,
+    "sha256": "ac1828e9b80b338ef207b4c5be25339d138f707589262dd91fde7bc239b3463b",
+    "ranges": [
+      {
+        "start": 0,
+        "length": 34560,
+        "sha256": "5e874c2ff691ca6c325f64843f83459ca274a1058d3a5ac5c0652c18b6759c0c"
+      },
+      {
+        "start": 3256864,
+        "length": 163922,
+        "sha256": "b71a879824dfe94ea1aa5cf764ad2d7553516f2b68f2c50284f913655f3df8b0"
+      },
+      {
+        "start": 11645472,
+        "length": 163922,
+        "sha256": "f726756f07b3f53fa2b423c0fee12ccfab986d56dd1d4029d8d1d7d66d9f6f54"
+      },
+      {
+        "start": 20034080,
+        "length": 163922,
+        "sha256": "369290305952f1d562972877c875fb593078b2f026191aa18a495a52f8f80711"
+      },
+      {
+        "start": 28422688,
+        "length": 163922,
+        "sha256": "6e1d6b3ef0304d666588074b96fd8920e79d33ce0e3b1a78005d82f833860317"
+      },
+      {
+        "start": 36811296,
+        "length": 163922,
+        "sha256": "adaa9ba99dd30d118698067cfe755a3f5bea8861474c22afc3d48734e9e68a7e"
+      },
+      {
+        "start": 45199904,
+        "length": 163922,
+        "sha256": "b5ad17213e7571c1c0b4f90482a3fb7fc40bc84bae96fa21a31b3ae2247076d1"
+      },
+      {
+        "start": 53588512,
+        "length": 163922,
+        "sha256": "cfc8446c0f456e7d6a4f44f45d5aae33a9e0d11b4f3bdb2379cd434bb32d9cff"
+      },
+      {
+        "start": 61977120,
+        "length": 163922,
+        "sha256": "28b609312fb17964ab39c396219b8bebff8b243d24732c5414e897877a9b842d"
+      }
+    ]
+  },
+  "02514236001_06201_00001": {
+    "name": "jw02514236001_06201_00001_nrcalong_uncal.fits",
+    "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw02514236001_06201_00001_nrcalong_uncal.fits",
+    "date": "2023-10-14T05:44:21.383",
+    "kind": "NRC_IMAGE",
+    "filter": "F277W",
+    "mode": "MEDIUM2",
+    "group_seconds": 107.368,
+    "groups_one_based": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "origin_xy": [
+      1648,
+      788
+    ],
+    "origin_is_zero_based": true,
+    "header_bytes": 25920,
+    "sha256": "2583f1d4adce182d4bd33c28e9211029ca64863b08ac2a5ce15266c299ef7071",
+    "ranges": [
+      {
+        "start": 0,
+        "length": 34560,
+        "sha256": "5f1c0fda798e701de519a28b306a2076f9fc12c622eec4db8775e05d5bfd74af"
+      },
+      {
+        "start": 3256864,
+        "length": 163922,
+        "sha256": "b45a3566beee35a54f6a4b61d6a7661daffe765939d75b9314699784e3ed2682"
+      },
+      {
+        "start": 11645472,
+        "length": 163922,
+        "sha256": "cabac46f0783b0564dd9aba5e8efa649b586b69d70baaabe240bfa82f95145c7"
+      },
+      {
+        "start": 20034080,
+        "length": 163922,
+        "sha256": "c1ee3293cab2413e8a4d1aa6ceec13aeb481525e10e3056a0fdc2154301ee76f"
+      },
+      {
+        "start": 28422688,
+        "length": 163922,
+        "sha256": "59f755f7c6aede4d7282c768bd62cc70d42a3c7a04fa4e1e679efcdb9a5b61cd"
+      },
+      {
+        "start": 36811296,
+        "length": 163922,
+        "sha256": "c1b24b433f12ecf3f460e6542b22564807183a81a082b2fcb61b7ff00746722b"
+      },
+      {
+        "start": 45199904,
+        "length": 163922,
+        "sha256": "b2ae991a97e771eb53a4be187fdeacee0302ab81f8c1de340b1c54bf32d9313b"
+      },
+      {
+        "start": 53588512,
+        "length": 163922,
+        "sha256": "1732f9bb9a8b014c72dc7474c548be546702f19ec30680c8b2b6b8ed0023db6a"
+      },
+      {
+        "start": 61977120,
+        "length": 163922,
+        "sha256": "51b6d5a5bbe2beea5615df1bf0c5aa39dcdf954d4b46a4ac2aa15db572e7762f"
+      }
+    ]
+  },
+  "02514237001_07201_00001": {
+    "name": "jw02514237001_07201_00001_nrcalong_uncal.fits",
+    "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw02514237001_07201_00001_nrcalong_uncal.fits",
+    "date": "2023-10-14T06:02:36.513",
+    "kind": "NRC_IMAGE",
+    "filter": "F356W",
+    "mode": "MEDIUM8",
+    "group_seconds": 107.368,
+    "groups_one_based": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "origin_xy": [
+      1648,
+      788
+    ],
+    "origin_is_zero_based": true,
+    "header_bytes": 25920,
+    "sha256": "9ef3a28b1f1429e45bf69521fc6d608e03b3d2ce9d69dfb9c8d58c2637e013af",
+    "ranges": [
+      {
+        "start": 0,
+        "length": 34560,
+        "sha256": "b5325897636f0793f39c08a5c04ddb9d00b4f2102ab2de9ebc694ab5da3553df"
+      },
+      {
+        "start": 3256864,
+        "length": 163922,
+        "sha256": "e8eea36f68d1e34d9578feb3b09f9aef0f3f12ffd65b3c9c28b9f193602b6685"
+      },
+      {
+        "start": 11645472,
+        "length": 163922,
+        "sha256": "db9dad6c24a2f7db700b9eb19b8457788cd81d18595c5f6c365337d7f2923920"
+      },
+      {
+        "start": 20034080,
+        "length": 163922,
+        "sha256": "ebb33b843bf718de920c3cda8c0afe549b43bdb3888b12368e579673ca1237e1"
+      },
+      {
+        "start": 28422688,
+        "length": 163922,
+        "sha256": "74a1473d032bd6ecdfde0e7e5a04000e75cbd44a65feb1d5bda78516aef440aa"
+      },
+      {
+        "start": 36811296,
+        "length": 163922,
+        "sha256": "4aded31ccd22fd09a9b92b677bc0487d02604c45ec8e507f27c6122aecb11c9f"
+      },
+      {
+        "start": 45199904,
+        "length": 163922,
+        "sha256": "f5bc5395a0b9b31554c11943832dda730edcd0a2418e19654939b9a7c281eabe"
+      },
+      {
+        "start": 53588512,
+        "length": 163922,
+        "sha256": "3f79c1f5f4bcdaec055890c0bf572744609e16a1abd84c4c650489cb0461cf66"
+      },
+      {
+        "start": 61977120,
+        "length": 163922,
+        "sha256": "9126fb538c18adc94abf1e4b05c6f13f0131d70f71c56ed0fcfc03b61511f5c4"
+      }
+    ]
+  },
+  "02514237001_09201_00001": {
+    "name": "jw02514237001_09201_00001_nrcalong_uncal.fits",
+    "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw02514237001_09201_00001_nrcalong_uncal.fits",
+    "date": "2023-10-14T06:22:17.568",
+    "kind": "NRC_IMAGE",
+    "filter": "F356W",
+    "mode": "MEDIUM8",
+    "group_seconds": 107.368,
+    "groups_one_based": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "origin_xy": [
+      1648,
+      788
+    ],
+    "origin_is_zero_based": true,
+    "header_bytes": 25920,
+    "sha256": "5401d0a9d93b3bab57f17854dbbb5071d332b2a2ed330e671db1d856beb9a6f2",
+    "ranges": [
+      {
+        "start": 0,
+        "length": 34560,
+        "sha256": "3af9823efb374abf87a94169d0ef3e96409afe16d16fc310a3899439cdd99e10"
+      },
+      {
+        "start": 3256864,
+        "length": 163922,
+        "sha256": "f567b16104fca0db80266135caf756adb9a7cc1fb3d62b5883dcf9e0db6a1f9e"
+      },
+      {
+        "start": 11645472,
+        "length": 163922,
+        "sha256": "afb1ec178ce8be609e835c3824a5fc20838409af155a3fc466cdb5f58ed6f3b6"
+      },
+      {
+        "start": 20034080,
+        "length": 163922,
+        "sha256": "8e0ea48b6b8f75c282654288674324802bcfe5d3a4674f31ad1b27637fc15822"
+      },
+      {
+        "start": 28422688,
+        "length": 163922,
+        "sha256": "00a7d60f6d36a944e83099555960a2cea1df628556ada63b6166bf970a037ea8"
+      },
+      {
+        "start": 36811296,
+        "length": 163922,
+        "sha256": "b43dc4eba7497e5e2e8e965695e297c907ea4750936a3c02bbe484f4e6697fd3"
+      },
+      {
+        "start": 45199904,
+        "length": 163922,
+        "sha256": "d15a90c013628caed45f5706e55db5bb4b28a7d7aa346c86adcd865ff40cd958"
+      },
+      {
+        "start": 53588512,
+        "length": 163922,
+        "sha256": "dba7e29d4e18e0d304a9c8215516c47be617cab476a8aaacb73712dc922b8854"
+      },
+      {
+        "start": 61977120,
+        "length": 163922,
+        "sha256": "cb0e1e76bf61beac140f2bd9f4ce390c5c5e183712b4f42fe3c10c095ede1613"
+      }
+    ]
+  },
+  "02514238001_03201_00001": {
+    "name": "jw02514238001_03201_00001_nrcalong_uncal.fits",
+    "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw02514238001_03201_00001_nrcalong_uncal.fits",
+    "date": "2023-10-14T04:37:04.331",
+    "kind": "NRC_IMAGE",
+    "filter": "F444W",
+    "mode": "MEDIUM2",
+    "group_seconds": 107.368,
+    "groups_one_based": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "origin_xy": [
+      1648,
+      788
+    ],
+    "origin_is_zero_based": true,
+    "header_bytes": 25920,
+    "sha256": "02ed85df4ccefa8245a97208c9d4bbb8c44e92aa0a016bed58d25b0f0a7873a7",
+    "ranges": [
+      {
+        "start": 0,
+        "length": 34560,
+        "sha256": "73030eea53d9cbf9c27afe9bdd159ef83ce1507f31ba4c16868be6b0937ad7cc"
+      },
+      {
+        "start": 3256864,
+        "length": 163922,
+        "sha256": "30b5fa6244955792e66ef9fe13c66efd1f912676a387de71481423aee74a88ad"
+      },
+      {
+        "start": 11645472,
+        "length": 163922,
+        "sha256": "887494b724a2800c818a1f2cc30e7e5432c9d8eb27056a673e1e5dfdae1b270e"
+      },
+      {
+        "start": 20034080,
+        "length": 163922,
+        "sha256": "7091837125cb58da338f013765e1637a6af0649df7e57e9e569c3ad1eb05f431"
+      },
+      {
+        "start": 28422688,
+        "length": 163922,
+        "sha256": "8162b3955dfe3b9c49948fd78b6a76b008614772806fe351bc64ea2548460ea0"
+      },
+      {
+        "start": 36811296,
+        "length": 163922,
+        "sha256": "d4efb98f76f2ce50d244dfcc08ff62bbde145ca2d6eca59cbb7b99de0321851a"
+      },
+      {
+        "start": 45199904,
+        "length": 163922,
+        "sha256": "8eb6ea3a501ccd90aecac8025d16e75024bcfef42ae87d4ca5b6785b63761602"
+      },
+      {
+        "start": 53588512,
+        "length": 163922,
+        "sha256": "5d0cac3ac02847e83335e83aa9339129582930f152d6451f49d30b96a1459726"
+      },
+      {
+        "start": 61977120,
+        "length": 163922,
+        "sha256": "fee8f5cc9f43d234b0aa0772d2016f8e378a57ca9c2d484b11f5efe9a938b6c2"
+      }
+    ]
+  },
+  "02514238001_03201_00002": {
+    "name": "jw02514238001_03201_00002_nrcalong_uncal.fits",
+    "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw02514238001_03201_00002_nrcalong_uncal.fits",
+    "date": "2023-10-14T04:52:06.218",
+    "kind": "NRC_IMAGE",
+    "filter": "F444W",
+    "mode": "MEDIUM2",
+    "group_seconds": 107.368,
+    "groups_one_based": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "origin_xy": [
+      1648,
+      788
+    ],
+    "origin_is_zero_based": true,
+    "header_bytes": 25920,
+    "sha256": "8f73e3d61f8a6f3d9250c22bd5abc9af03926222b10714c31727f6816d7fc79e",
+    "ranges": [
+      {
+        "start": 0,
+        "length": 34560,
+        "sha256": "7f11176fea17e47fe04c8cd41e0f46502581151594201a600d48fc9756665518"
+      },
+      {
+        "start": 3256864,
+        "length": 163922,
+        "sha256": "1c9de8d67772bf19b1c061432d3073c9992ae5a2f4aa990b476e91712298933c"
+      },
+      {
+        "start": 11645472,
+        "length": 163922,
+        "sha256": "9a3ac426fd5e5e43eff4cc7bd3808a92683e4232b89e9ac99246589e443b38ab"
+      },
+      {
+        "start": 20034080,
+        "length": 163922,
+        "sha256": "71d482e8bea5bb49dc394d5d62598b11602e0bea3f54f2edc4b9043ed56a8a8b"
+      },
+      {
+        "start": 28422688,
+        "length": 163922,
+        "sha256": "1729bf00ca61fa1790db997ad84fda5e9b8f2ac4ce94d7abba3d3ce146ad8cef"
+      },
+      {
+        "start": 36811296,
+        "length": 163922,
+        "sha256": "3413b4312e8ae35a38109dac04925947dcda501ef1e8bd01ad212f60e846051c"
+      },
+      {
+        "start": 45199904,
+        "length": 163922,
+        "sha256": "3ad38f8d4f6252bf1d7a13b5e155c8747ed86cee7ce32919a31eb6bbe3114137"
+      },
+      {
+        "start": 53588512,
+        "length": 163922,
+        "sha256": "4cbac40c4e3911d55f884b93c23746ccceac065c7e091c61c19bab43360ce09b"
+      },
+      {
+        "start": 61977120,
+        "length": 163922,
+        "sha256": "e73e6092752be31ecbd23b2a2364d820e75d7f2dfcbab16c53097e30025fc180"
+      }
+    ]
+  },
+  "02514238001_03201_00003": {
+    "name": "jw02514238001_03201_00003_nrcalong_uncal.fits",
+    "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw02514238001_03201_00003_nrcalong_uncal.fits",
+    "date": "2023-10-14T05:06:57.353",
+    "kind": "NRC_IMAGE",
+    "filter": "F444W",
+    "mode": "MEDIUM2",
+    "group_seconds": 107.368,
+    "groups_one_based": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "origin_xy": [
+      1648,
+      788
+    ],
+    "origin_is_zero_based": true,
+    "header_bytes": 25920,
+    "sha256": "ea8f9cab715a7c969383a0a1123d804f954a11c689fde798df80fd99dd72c8ee",
+    "ranges": [
+      {
+        "start": 0,
+        "length": 34560,
+        "sha256": "5dde6d2fec9f631854754649ca67b247b4c538cc5f713d9315e0c859b32ecad9"
+      },
+      {
+        "start": 3256864,
+        "length": 163922,
+        "sha256": "b51565abf1e74f4ae0c74b019c4403be919164b096cb7caca46309293b33caac"
+      },
+      {
+        "start": 11645472,
+        "length": 163922,
+        "sha256": "ef24c597cb5eb710db63547dea505c14974ea8ba854edc457a1c6452120eafa7"
+      },
+      {
+        "start": 20034080,
+        "length": 163922,
+        "sha256": "de653ccc470dec4f1a012d56f82df277c3a39c89f3a4e9416ff59a48c992b8af"
+      },
+      {
+        "start": 28422688,
+        "length": 163922,
+        "sha256": "9024e5ffff807fe7c58e2eda0ccdaacd113904eda00728b4e0bca2deb33ea83d"
+      },
+      {
+        "start": 36811296,
+        "length": 163922,
+        "sha256": "da560eb823b3790a524564e0ddb07e172edd0cc3c5d271c26ace01f240912396"
+      },
+      {
+        "start": 45199904,
+        "length": 163922,
+        "sha256": "522d08e46b5cba19e5ccb23ecfccad1e89d415b92a21ca1114e390bb6ef5a405"
+      },
+      {
+        "start": 53588512,
+        "length": 163922,
+        "sha256": "d9ad5ab8889e25ede1ef0074ce1f5fe3ac58ac113ea0d692197c7293ee4250fe"
+      },
+      {
+        "start": 61977120,
+        "length": 163922,
+        "sha256": "1a7368361bf363eec927349a2ff67579d7c92c70a8a2aa1ab93dacc015eaa2e0"
+      }
+    ]
+  },
+  "01453011001_05201_00001": {
+    "name": "jw01453011001_05201_00001_nrcalong_uncal.fits",
+    "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01453011001_05201_00001_nrcalong_uncal.fits",
+    "date": "2022-07-01T05:24:10.737",
+    "kind": "NRC_DARK",
+    "filter": "N/A",
+    "mode": "RAPID",
+    "group_seconds": 10.737,
+    "groups_one_based": [
+      1,
+      38,
+      113,
+      150
+    ],
+    "origin_xy": [
+      1660,
+      800
+    ],
+    "origin_is_zero_based": true,
+    "header_bytes": 23040,
+    "sha256": "ea08b14c742717fc42cecf0c48b539a05bb26313283417bd7c009ea5ae0c6d8c",
+    "ranges": [
+      {
+        "start": 0,
+        "length": 34560,
+        "sha256": "589c9c4bc1a6f4d9aed3e56301eac45a45a4d70a1e459278ba0793416ef43ba8"
+      },
+      {
+        "start": 3303160,
+        "length": 65570,
+        "sha256": "f34a591e7ff90888a06a9a8e584ccc2a6c3ea0a1cc0d0c0a57f9491af1f9c308"
+      },
+      {
+        "start": 313681656,
+        "length": 65570,
+        "sha256": "e3725f8f9109633a9f0899052821e3526dbccf35316ad31962d541b490b6f90d"
+      },
+      {
+        "start": 942827256,
+        "length": 65570,
+        "sha256": "d5be090fd9cebd5e3c5298ea28239c7ea31e60c53191f853eec3f310cd274809"
+      },
+      {
+        "start": 1253205752,
+        "length": 65570,
+        "sha256": "78b1aa688d783106bacd9f57db58931bd76e7203a5b6b8b44d57b14df2e764a4"
+      },
+      {
+        "start": 1261594360,
+        "length": 65570,
+        "sha256": "5056d7fde8b025b56a28b955196e6a12a41913388c6f1f2586598bc9c23f7a57"
+      },
+      {
+        "start": 1571972856,
+        "length": 65570,
+        "sha256": "5a533d61b065eee4ced10e64bf161c83ab213c22101ebb3a3c52d524e0184138"
+      },
+      {
+        "start": 2201118456,
+        "length": 65570,
+        "sha256": "62a837e55dda82d49023e5d05e79b76171b7a3784c3f9558fd353952ea3dcd3f"
+      },
+      {
+        "start": 2511496952,
+        "length": 65570,
+        "sha256": "c91f5ef01a104eac99b81b3469d5b8650fe800a3d2d87e6a3c0925c499565164"
+      }
+    ]
+  },
+  "01453015001_03201_00001": {
+    "name": "jw01453015001_03201_00001_nrcalong_uncal.fits",
+    "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01453015001_03201_00001_nrcalong_uncal.fits",
+    "date": "2022-11-17T01:15:52.848",
+    "kind": "NRC_DARK",
+    "filter": "N/A",
+    "mode": "RAPID",
+    "group_seconds": 10.737,
+    "groups_one_based": [
+      1,
+      38,
+      113,
+      150
+    ],
+    "origin_xy": [
+      1660,
+      800
+    ],
+    "origin_is_zero_based": true,
+    "header_bytes": 23040,
+    "sha256": "732806376222d25dbbef7334f524bf840654dc0bd40aff28ae7deefbdc014a17",
+    "ranges": [
+      {
+        "start": 0,
+        "length": 34560,
+        "sha256": "6e059b073212c7afa089e48bd0c0d2831f879e01e6addf5c584d8243904d94d5"
+      },
+      {
+        "start": 3303160,
+        "length": 65570,
+        "sha256": "f0268a7af15cc71f03d27e8b160e3189c1d22f23ac277ed7588415dfdb7ea31f"
+      },
+      {
+        "start": 313681656,
+        "length": 65570,
+        "sha256": "8254c3d0b98b824283b59f7845ca211ad9f050117dcefeb71a088b3569ca9e3e"
+      },
+      {
+        "start": 942827256,
+        "length": 65570,
+        "sha256": "1844d76e32089b9fb0350a93e85d479eafa436c0b655efec4e871814a7a9c243"
+      },
+      {
+        "start": 1253205752,
+        "length": 65570,
+        "sha256": "85e4896f62324b5a480fb6edc3e6fd238bee38981223c18e5e6649a54614a585"
+      },
+      {
+        "start": 1261594360,
+        "length": 65570,
+        "sha256": "9af3f25fadaa53b029cc223bcb75b5b9798ebb5cdb9f8e1530063cc1abda94b8"
+      },
+      {
+        "start": 1571972856,
+        "length": 65570,
+        "sha256": "9b6dbdae1ce54e86b3248d6685ce34be8f9b168327eede4f77abfd4d7026f3ca"
+      },
+      {
+        "start": 2201118456,
+        "length": 65570,
+        "sha256": "6a0f6959676a8127c9c006d931168dff777f010ef0638586ed70b7a86d1aec35"
+      },
+      {
+        "start": 2511496952,
+        "length": 65570,
+        "sha256": "2cee595bbcd2319415fe714b9bcf4e1c9687dc1f50a258fb8f3472696d11e24e"
+      }
+    ]
+  },
+  "01453017001_02201_00001": {
+    "name": "jw01453017001_02201_00001_nrcalong_uncal.fits",
+    "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01453017001_02201_00001_nrcalong_uncal.fits",
+    "date": "2023-04-07T13:42:33.587",
+    "kind": "NRC_DARK",
+    "filter": "N/A",
+    "mode": "RAPID",
+    "group_seconds": 10.737,
+    "groups_one_based": [
+      1,
+      38,
+      113,
+      150
+    ],
+    "origin_xy": [
+      1660,
+      800
+    ],
+    "origin_is_zero_based": true,
+    "header_bytes": 23040,
+    "sha256": "4642b8e182c838629d47b371b66aa3aec30242f1822031b1f494c4bc4bc53ce4",
+    "ranges": [
+      {
+        "start": 0,
+        "length": 34560,
+        "sha256": "9dd47618bf240d3d873b66666f8481f9df174da47f4383b1f152de37be7d62dc"
+      },
+      {
+        "start": 3303160,
+        "length": 65570,
+        "sha256": "b25fd0608eea7ed7720847d2fe852336217b7525cdaa81adbcba86b4cee0ab8d"
+      },
+      {
+        "start": 313681656,
+        "length": 65570,
+        "sha256": "4503b4f5c3e7dfce537a5eef60340fb10ab1c442a37401be8611625cb2a88836"
+      },
+      {
+        "start": 942827256,
+        "length": 65570,
+        "sha256": "5f6b478a43482d77099d44ef685033ed9a3231cfb95ee6b7b7b48b440923eb0d"
+      },
+      {
+        "start": 1253205752,
+        "length": 65570,
+        "sha256": "ad23d534f192bcd6fbb4fbf87d3acaf79b0e03345f02059bee808948128e4268"
+      },
+      {
+        "start": 1261594360,
+        "length": 65570,
+        "sha256": "659b6df820b3d1e264f188ae4d990642798ee0162b9ffd18f058be667c8b1764"
+      },
+      {
+        "start": 1571972856,
+        "length": 65570,
+        "sha256": "6843b60cd62eb56d1a62385dd179a637004c9811ba2cafa3dcb2e2d0226c9f18"
+      },
+      {
+        "start": 2201118456,
+        "length": 65570,
+        "sha256": "f0682c8059b3cb267a9530a757210df0e85506f2b1bdd0121685b724384acedd"
+      },
+      {
+        "start": 2511496952,
+        "length": 65570,
+        "sha256": "371e02e7552c8b6fe6c8c933c61bab31fe2a70db6820f7b37ffbaa58104cdde7"
+      }
+    ]
+  },
+  "01453019001_03301_00001": {
+    "name": "jw01453019001_03301_00001_nrcalong_uncal.fits",
+    "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01453019001_03301_00001_nrcalong_uncal.fits",
+    "date": "2023-08-08T05:31:02.858",
+    "kind": "NRC_DARK",
+    "filter": "N/A",
+    "mode": "RAPID",
+    "group_seconds": 10.737,
+    "groups_one_based": [
+      1,
+      38,
+      113,
+      150
+    ],
+    "origin_xy": [
+      1660,
+      800
+    ],
+    "origin_is_zero_based": true,
+    "header_bytes": 23040,
+    "sha256": "9990f452b261c9cd38ccc66cbb2d2ba6ddce8cd6a3fd0db94733e6fbed74ccd0",
+    "ranges": [
+      {
+        "start": 0,
+        "length": 34560,
+        "sha256": "7f38b91b88f40e7bcedd8abda5db541ea37fb3e06f4e6920cffff3d9d8fd00ab"
+      },
+      {
+        "start": 3303160,
+        "length": 65570,
+        "sha256": "4ff32867eb1fda812616afba7c053d8b0d827c2adae2f1868b9216ae53c12849"
+      },
+      {
+        "start": 313681656,
+        "length": 65570,
+        "sha256": "be1d8cfb1f918466e5966de75d470a0e9abc44d8489fe3658ac70542bcb514c8"
+      },
+      {
+        "start": 942827256,
+        "length": 65570,
+        "sha256": "f2074bce631884dadd02dc5e7c38a7ceb5c6df63b3f7183969c7e35d01ea6703"
+      },
+      {
+        "start": 1253205752,
+        "length": 65570,
+        "sha256": "ad584d7404f6e3aeb8a63614893816d36dcea5bf244a8a335abfbdcfa2e3ab64"
+      },
+      {
+        "start": 1261594360,
+        "length": 65570,
+        "sha256": "de5d94e805415ccdf76b8a6dc23ce71a906cb8fa682e439696d5231d6fb1cc99"
+      },
+      {
+        "start": 1571972856,
+        "length": 65570,
+        "sha256": "f662375d674a2a60e2d32ec118e283dbf8bc5ce326a4bd88da5b1ab2d4947d98"
+      },
+      {
+        "start": 2201118456,
+        "length": 65570,
+        "sha256": "d15f93b32775de1f397b20c906fd4f897e62e794cdb0d126bd8bad15f3171748"
+      },
+      {
+        "start": 2511496952,
+        "length": 65570,
+        "sha256": "5ab291898adba401e7a63ebc8112769b5299808eedaf073537c807feb667dca2"
+      }
+    ]
+  },
+  "04442001001_02201_00001": {
+    "name": "jw04442001001_02201_00001_nrcalong_uncal.fits",
+    "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw04442001001_02201_00001_nrcalong_uncal.fits",
+    "date": "2023-11-07T15:27:31.721",
+    "kind": "NRC_DARK",
+    "filter": "N/A",
+    "mode": "RAPID",
+    "group_seconds": 10.737,
+    "groups_one_based": [
+      1,
+      38,
+      113,
+      150
+    ],
+    "origin_xy": [
+      1660,
+      800
+    ],
+    "origin_is_zero_based": true,
+    "header_bytes": 23040,
+    "sha256": "32f75a83b02dee7e1331ada9a1f5884a85ad281929cf1dbfa93543178ff55690",
+    "ranges": [
+      {
+        "start": 0,
+        "length": 34560,
+        "sha256": "f4d8bc9f57e446dddfe33c2da27f711742b1363c4a596017de46a58b0b44ff91"
+      },
+      {
+        "start": 3303160,
+        "length": 65570,
+        "sha256": "18a6950df7515eeabf29a4b096f5bdf61221c1bb07ace3e209da089fb71b689e"
+      },
+      {
+        "start": 313681656,
+        "length": 65570,
+        "sha256": "04348946a908bf8800c7effd0e00256899190694af4a89d831bdcbac8661d059"
+      },
+      {
+        "start": 942827256,
+        "length": 65570,
+        "sha256": "dcac871052faa7277c795c6e6c40b19b2e5831fe09b1a9e146dfaf9b0ff823b4"
+      },
+      {
+        "start": 1253205752,
+        "length": 65570,
+        "sha256": "f8a9356cb0deb0537ade778fc0cc8ccefb23752a58e329cae8576a7f260673f6"
+      },
+      {
+        "start": 1261594360,
+        "length": 65570,
+        "sha256": "d55971b25fa5c7a15c1e096b1efd89d5fcfb334260bbf756d53aa9504dca2114"
+      },
+      {
+        "start": 1571972856,
+        "length": 65570,
+        "sha256": "a3655ccc4523bf753aab1415ec9c56a262802cf94ae0a2f2f0db3435a8d2572f"
+      },
+      {
+        "start": 2201118456,
+        "length": 65570,
+        "sha256": "724ff543f753b696943ed6b7851641fb36dff6485568cfbe635d5704dd9fc378"
+      },
+      {
+        "start": 2511496952,
+        "length": 65570,
+        "sha256": "e3822e50a546daf907420803740ee785d7765d0f313c7dbdf6491fc7977d5658"
+      }
+    ]
+  },
+  "04442005001_02201_00001": {
+    "name": "jw04442005001_02201_00001_nrcalong_uncal.fits",
+    "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw04442005001_02201_00001_nrcalong_uncal.fits",
+    "date": "2024-02-27T07:00:21.204",
+    "kind": "NRC_DARK",
+    "filter": "N/A",
+    "mode": "RAPID",
+    "group_seconds": 10.737,
+    "groups_one_based": [
+      1,
+      38,
+      113,
+      150
+    ],
+    "origin_xy": [
+      1660,
+      800
+    ],
+    "origin_is_zero_based": true,
+    "header_bytes": 23040,
+    "sha256": "d532447c9e8640dbd0c37feafdac6867889c93395882a0a129c1731baeec1d80",
+    "ranges": [
+      {
+        "start": 0,
+        "length": 34560,
+        "sha256": "d3aabec4119db035e826bc7d1a45b6e4773945300ac0fd6f3f40b6a78bb97340"
+      },
+      {
+        "start": 3303160,
+        "length": 65570,
+        "sha256": "c233eecc5e7506f858c5312a5a66aa02e24692d71a9122c8bab5ed8cb0f40f29"
+      },
+      {
+        "start": 313681656,
+        "length": 65570,
+        "sha256": "c6d3c3f0b89cf6d5c2e1dbd1f9ad1a3deed61bcd76dd6c9709cef6badc354a10"
+      },
+      {
+        "start": 942827256,
+        "length": 65570,
+        "sha256": "e10fff6b6a2d668bced94ca382657643ba921d48740eb706a1ac86dbbf555f1b"
+      },
+      {
+        "start": 1253205752,
+        "length": 65570,
+        "sha256": "5ff5ddc9cb27a17d02c30ffebbd76fbe340fbc873f02f69d1baa90c1cd7af1c8"
+      },
+      {
+        "start": 1261594360,
+        "length": 65570,
+        "sha256": "bcce6d5c556e5c5ad9fc144fd2ba0b13486c6da388c1fa1cab5cfb08cf1e6d86"
+      },
+      {
+        "start": 1571972856,
+        "length": 65570,
+        "sha256": "f0e6dab506ae2fb44353ad96322fa6ce6604d12a346f01b5541890f74ed98c5e"
+      },
+      {
+        "start": 2201118456,
+        "length": 65570,
+        "sha256": "8e4c875dab9a444d6aeb9ff0a2f3072c039c05b16dd6eb0d97f5120decc9c1dc"
+      },
+      {
+        "start": 2511496952,
+        "length": 65570,
+        "sha256": "93095806223d0766ac5d4aeb6648ce20c581893e3ae80cac161eb5d0a8b7d2ad"
+      }
+    ]
+  },
+  "04442007001_02201_00001": {
+    "name": "jw04442007001_02201_00001_nrcalong_uncal.fits",
+    "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw04442007001_02201_00001_nrcalong_uncal.fits",
+    "date": "2024-05-24T01:48:33.450",
+    "kind": "NRC_DARK",
+    "filter": "N/A",
+    "mode": "RAPID",
+    "group_seconds": 10.737,
+    "groups_one_based": [
+      1,
+      38,
+      113,
+      150
+    ],
+    "origin_xy": [
+      1660,
+      800
+    ],
+    "origin_is_zero_based": true,
+    "header_bytes": 23040,
+    "sha256": "38bc955f14dd6e321991dc14ae4dd1c9e02f1e2b256af23b0ef74c038689b257",
+    "ranges": [
+      {
+        "start": 0,
+        "length": 34560,
+        "sha256": "ad22f64c1fd01b5bc98fcf01c2ecf12d4d77c6ec89d94f339c42678690983765"
+      },
+      {
+        "start": 3303160,
+        "length": 65570,
+        "sha256": "b4ed55f336d276257bc729fc931e5a7b5333998a00b37eaa69bd47f0d781722e"
+      },
+      {
+        "start": 313681656,
+        "length": 65570,
+        "sha256": "ca48d37c22f31ddd0c0fb9021efc8615ccf7b69115c16f0bf22d18dfd401a13e"
+      },
+      {
+        "start": 942827256,
+        "length": 65570,
+        "sha256": "2660b6ff8fea413a7353a387e2f48675f7d5b06b11daf9ebb3cb6a11fa142736"
+      },
+      {
+        "start": 1253205752,
+        "length": 65570,
+        "sha256": "6e7b4d8e35b2ca3a60c6dc8c3aa555ee76149d3ad3d32bf49003980220418558"
+      },
+      {
+        "start": 1261594360,
+        "length": 65570,
+        "sha256": "8e41343f7eb11047f752d28c5e96e6919d54587a12babdad66f209a8d9a0104d"
+      },
+      {
+        "start": 1571972856,
+        "length": 65570,
+        "sha256": "4cbf6c9204cb83c1428950697669c902bf973d104a9eb989deb10b1940a9b378"
+      },
+      {
+        "start": 2201118456,
+        "length": 65570,
+        "sha256": "e6462bd776e24b616295bebdd48b7b93373b236d9d79a08853fe21fd8bcb65aa"
+      },
+      {
+        "start": 2511496952,
+        "length": 65570,
+        "sha256": "de9cb61b7e3e68267a82fcfd6e99d5935886e97c3f33427da6a185efefbf9867"
+      }
+    ]
+  }
+}

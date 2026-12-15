@@ -1,0 +1,95 @@
+{
+  "masks": {
+    "0063": {
+      "DATE": "2022-06-17T20:24:14.863",
+      "USEAFTER": "2022-04-14T00:00:00",
+      "PEDIGREE": "INFLIGHT 2022-04-14 2022-05-05"
+    },
+    "0076": {
+      "DATE": "2024-08-15T19:48:37.234",
+      "USEAFTER": "2022-07-01T00:00:00",
+      "PEDIGREE": "INFLIGHT 2022-07-01 2024-06-01"
+    }
+  },
+  "controls": {
+    "n_catalog_candidates": 4096
+  },
+  "cal_urls": {
+    "02514236001_04201_00001": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw02514236001_04201_00001_nrcalong_cal.fits",
+    "02514236001_06201_00001": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw02514236001_06201_00001_nrcalong_cal.fits",
+    "02514237001_07201_00001": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw02514237001_07201_00001_nrcalong_cal.fits",
+    "02514237001_09201_00001": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw02514237001_09201_00001_nrcalong_cal.fits",
+    "02514238001_03201_00001": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw02514238001_03201_00001_nrcalong_cal.fits",
+    "02514238001_03201_00002": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw02514238001_03201_00002_nrcalong_cal.fits",
+    "02514238001_03201_00003": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw02514238001_03201_00003_nrcalong_cal.fits"
+  },
+  "mosaic": {
+    "url": "https://s3.amazonaws.com/grizli-v2/JwstMosaics/v7/gds-grizli-v7.2-f277w-clear_drc_sci.fits.gz",
+    "etag": "\"b53833fbf8800dc8449f68709466449b-57\"",
+    "cut": {
+      "field": "gds-grizli-v7.2",
+      "key": "gds-grizli-v7.2:37617",
+      "id": 37617,
+      "role": "target",
+      "ra": 53.09923244914819,
+      "dec": -27.803233253003377,
+      "mag": "28.537717895477705",
+      "program": "jw02514",
+      "band": "F277W",
+      "x0": 10540,
+      "y0": 6663,
+      "n": 65,
+      "offset": 382168432,
+      "stride": 57344,
+      "file": "dja-F277W-37617.bin",
+      "sha256": "ec7f45600c86b070e73b9004333e566e3eb190eb640a620c32cef17cbd33b1bc"
+    }
+  },
+  "bits": {
+    "0": "GOOD",
+    "1": "DO_NOT_USE",
+    "2": "SATURATED",
+    "4": "JUMP_DET",
+    "8": "DROPOUT",
+    "16": "OUTLIER",
+    "32": "PERSISTENCE",
+    "64": "AD_FLOOR",
+    "128": "CHARGELOSS",
+    "256": "UNRELIABLE_ERROR",
+    "512": "NON_SCIENCE",
+    "1024": "DEAD",
+    "2048": "HOT",
+    "4096": "WARM",
+    "8192": "LOW_QE",
+    "16384": "RC",
+    "32768": "TELEGRAPH",
+    "65536": "NONLINEAR",
+    "131072": "BAD_REF_PIXEL",
+    "262144": "NO_FLAT_FIELD",
+    "524288": "NO_GAIN_VALUE",
+    "1048576": "NO_LIN_CORR",
+    "2097152": "NO_SAT_CHECK",
+    "4194304": "UNRELIABLE_BIAS",
+    "8388608": "UNRELIABLE_DARK",
+    "16777216": "UNRELIABLE_SLOPE",
+    "33554432": "UNRELIABLE_FLAT",
+    "67108864": "OPEN",
+    "134217728": "ADJ_OPEN",
+    "268435456": "FLUX_ESTIMATED",
+    "536870912": "MSA_FAILED_OPEN",
+    "1073741824": "OTHER_BAD_PIXEL",
+    "2147483648": "REFERENCE_PIXEL"
+  },
+  "sha256": {
+    "inputs.npz": "c0785f6158bc9149ec06aee5425e799a8884b000167181184ef0804ae6ceb58d",
+    "windows.npz": "288da51adfb102721de6e99507c00fb178f2a9a509c0501bb79218d2c3277734",
+    "ranges.json": "785af5e990b305e3c6b4498675e07f5d1b3ffcb847077159d8c6a3e3ee9ed651",
+    "references.json": "7dced94c95d4aea1e42c9365554b30b4350e2be3e72e3930e7d9bc61b8b9b563"
+  },
+  "dja_files": {
+    "gds-grizli-v7.2-ir.cat.fits": "bd66a6db47c21fdfa50e97f74af13fe14e619879880251c865985ac53b9b3ee0",
+    "gds-grizli-v7.2-f277w-clear_wcs.csv": "45aaf0fba0fe3254b3942b4d1db935ae5e5b4d3881a9a6a284ffa20ad255d1da",
+    "gds-grizli-v7.2-f356w-clear_wcs.csv": "5950f4b2bc0dd493b57a5197f9eba91a00f6704ea61c4404db39834f7a929f48",
+    "gds-grizli-v7.2-f444w-clear_wcs.csv": "c3bd9ffdc4c35cd4af0f7243b6df8d5e6363b0c000427c2a535ef0b801de924a"
+  }
+}
